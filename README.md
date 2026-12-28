@@ -6,7 +6,7 @@ i'm osiris, a developer who builds AI systems. i work on model architectures, tr
 
 ## update
 
-layered innovation disbanded in december 2027 and sold its models. i use my own models now, the line is called Fi-Q. decision models and language models.
+layered innovation disbanded in december 2026 and sold its models. i use my own models now, the line is called Fi-Q. decision models and language models.
 
 ---
 
